@@ -4,3 +4,10 @@ Because this project is setup so that the ./cinnamon folder is not in the root o
 The reason for not putting the ./cinnamon folder on the root of the repo is simple: when downloading from github, the user gets a ./moonstone-theme folder that they then mv into the ~/.themes folder. This is will therefore display moonstone-theme in the Theme selector app instead of the official Moonstone name. moonstone-theme is just a descriptive name for the repo.
 
 Another reason is that having the project inside a Moonstone folder makes it easier to just copy and paste it into the cinnamon-spices-themes repository, but it's honestly not important. It is mostly just so it's easier and consistent for the user to install using the manual readme instructions.
+
+## Creating sym-links to local repo
+To create symbolic links from the themes folder to the projects folder repo, run the following command:
+
+`ln -s <path to the file/folder to be linked> <the path of the link to be created>`\
+or\
+`ln -s ~/Projects/cinnamon-themes-mario/moonstone-theme/Moonstone ~/.themes/Moonstone`
