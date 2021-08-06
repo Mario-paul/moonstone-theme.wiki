@@ -6,7 +6,7 @@ The reason for not putting the ./cinnamon folder on the root of the repo is simp
 Another reason is that having the project inside a Moonstone folder makes it easier to just copy and paste it into the cinnamon-spices-themes repository, but it's honestly not important. It is mostly just so it's easier and consistent for the user to install using the manual readme instructions.
 
 ## Creating sym-links to local repo
-To create symbolic links from the themes folder to the projects folder repo, run the following command:
+[To create symbolic links](https://www.freecodecamp.org/news/symlink-tutorial-in-linux-how-to-create-and-remove-a-symbolic-link/) from the themes folder to the projects folder repo, run the following command:
 
 `ln -s <path to the file/folder to be linked> <the path of the link to be created>`\
 or\
